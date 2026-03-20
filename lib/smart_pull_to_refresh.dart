@@ -1,5 +1,4 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+library smart_pull_to_refresh;
+
+export 'src/smart_pull_to_refresh.dart';
+export 'src/smart_refresh_controller.dart';
